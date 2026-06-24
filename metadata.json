@@ -1,0 +1,5 @@
+{
+  "name": "Multiple Video Generation",
+  "description": "Create, queue, and manage multiple video generation jobs with ease using Google Gemini AI.",
+  "requestFramePermissions": []
+}
